@@ -2,7 +2,7 @@
 # The kit is written in one reference palette (a warm light page, dark ink, a gold accent, white cards);
 # every colour of that palette is moved to the creator's own: page -> background, ink -> text, gold -> accent.
 # Real-app chrome (dark code windows, chat apps) and signal colours (red = wrong, green = ok) stay as they are.
-import json, pathlib, re, os
+import json, pathlib, re, os, hashlib
 
 REF_BG, REF_INK, REF_AC = (0xF5, 0xF4, 0xEE), (0x1F, 0x1E, 0x1D), (0xF2, 0xC2, 0x00)
 # neutrals of the reference page (between page and ink) -> placed on the creator's page->text line
@@ -126,7 +126,7 @@ class Theme:
                 def save_font(match):
                     remote = match.group(1)
                     suffix = pathlib.PurePosixPath(remote.split("?", 1)[0]).suffix or ".woff2"
-                    name = re.sub(r"[^a-zA-Z0-9_-]", "_", family) + suffix
+                    name = re.sub(r"[^a-zA-Z0-9_-]", "_", family) + "_" + hashlib.sha256(remote.encode("utf-8")).hexdigest()[:10] + suffix
                     destination = fdir / name
                     if not destination.exists():
                         try:
@@ -162,7 +162,7 @@ class Theme:
                 continue
             faces = []
             for path in sorted(matches):
-                weight = 700 if "bold" in path.stem.lower() else 400
+                weight = "100 900" if "variable" in path.stem.lower() else (700 if "bold" in path.stem.lower() else 400)
                 faces.append(
                     "@font-face{font-family:'" + family + "';"
                     "src:url('assets/fonts/" + path.name + "') format('"
