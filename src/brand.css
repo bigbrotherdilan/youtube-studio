@@ -1,0 +1,39 @@
+/* Local font files are optional but recommended for reproducible rendering.
+   Place licensed WOFF2 files in public/fonts using these exact filenames. */
+@font-face {
+  font-family: "Syne";
+  src: url("/fonts/Syne-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: block;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: block;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("/fonts/SpaceMono-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "Space Mono";
+  src: url("/fonts/SpaceMono-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+}
+:root {
+  --brand-background: #0B0D11;
+  --brand-text: #F8F9FA;
+  --brand-accent: #FFB800;
+  --brand-accent-secondary: #FF3B30;
+  --font-title: "Syne", Arial, sans-serif;
+  --font-body: "Plus Jakarta Sans", Arial, sans-serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
+}
