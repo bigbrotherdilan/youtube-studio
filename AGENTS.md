@@ -4,7 +4,7 @@ This project is a YouTube content studio. Two sibling toolkits do the work; run 
 - `youtube-research-skills/` for research, scripts and strategy (`python tools/yt.py transcript <url>`). Its `brand/`, `research/` and `tools/` paths are relative to that folder.
 - `ytb-edit-kit/` for editing in code (`python tools/edit_kit/new_video.py videos/<name>`). Its `brand/design.md`, `sfx/` and `videos/` paths are relative to that folder.
 
-Skills are installed in `.opencode/skills/` and cover research, hooks, scripts, storytelling, thumbnails/titles, retention, code editing, Shorts, sound design and virality. The shared cross-agent Cinematic Engine director lives at `.agents/skills/cinematic-engine/SKILL.md`; read it for video-production tasks and load its department playbooks as needed.
+Skills are installed in `.opencode/skills/` and cover research, hooks, scripts, storytelling, thumbnails/titles, retention, code editing, Shorts, sound design and virality. The shared cross-agent Cinematic Engine coordinator lives at `.agents/skills/cinematic-engine/SKILL.md`. The standalone specialist skills live in `.agents/skills/`: `cinematic-director`, `story-retention`, `camera-cinematography`, `motion-graphics`, `three-dimensional-animation`, `advanced-vfx`, `cinematic-sound`, `documentary-editing`, `visual-continuity`, and `cinematic-qa`. Read the coordinator for end-to-end production; invoke the relevant specialist skill for focused work.
 
 ## Rules
 
