@@ -4,12 +4,12 @@ This project is a YouTube content studio. Two sibling toolkits do the work; run 
 - `youtube-research-skills/` for research, scripts and strategy (`python tools/yt.py transcript <url>`). Its `brand/`, `research/` and `tools/` paths are relative to that folder.
 - `ytb-edit-kit/` for editing in code (`python tools/edit_kit/new_video.py videos/<name>`). Its `brand/design.md`, `sfx/` and `videos/` paths are relative to that folder.
 
-Skills are installed in `.opencode/skills/` and cover research, hooks, scripts, storytelling, thumbnails/titles, retention, code editing, Shorts, sound design and virality.
+Skills are installed in `.opencode/skills/` and cover research, hooks, scripts, storytelling, thumbnails/titles, retention, code editing, Shorts, sound design and virality. The shared cross-agent Cinematic Engine director lives at `.agents/skills/cinematic-engine/SKILL.md`; read it for video-production tasks and load its department playbooks as needed.
 
 ## Rules
 
 - Read `youtube-research-skills/CLAUDE.md` and `youtube-research-skills/brand/about_me/` before strategy, scripts or research reports. If `about_me/` is empty, run the `about-me` skill first.
-- Read `ytb-edit-kit/brand/design.md` before any visual or edit. On-screen text uses the creator's exact script words. Suggest the `design-system` skill if no design system exists.
+- Read `ytb-edit-kit/brand/design.md` before any visual or edit. Use `ytb-edit-kit/brand/design.json` as the source of truth for palette and font-family tokens across engines. On-screen text uses the creator's exact script words. Suggest the `design-system` skill if no design system exists.\n- For Remotion work, use the shared tokens in `src/brand.js` and motion primitives in `src/CinematicMotion.jsx`; do not reintroduce hard-coded brand colors or generic fonts.\n- Keep rendering deterministic: prefer local assets and cached fonts; never add remote CDN/font dependencies to a generated composition without explicit approval.
 - Never invent numbers or facts. Ask with option questions when unsure; put the recommended answer first.
 - The creator's own lines stay theirs: fix grammar only, never silently rewrite their wording.
 - Other creators' videos may be studied for ideas and structure; never copy their wording or clips.
