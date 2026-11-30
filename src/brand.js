@@ -1,4 +1,4 @@
-import design from '../ytb-edit-kit/brand/design.json' with {type: 'json'};
+import design from '../ytb-edit-kit/brand/design.json';
 
 export const BRAND = {
   colors: {
