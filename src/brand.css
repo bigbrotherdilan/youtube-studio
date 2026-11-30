@@ -2,28 +2,28 @@
    Place licensed WOFF2 files in public/fonts using these exact filenames. */
 @font-face {
   font-family: "Syne";
-  src: url("/fonts/Syne-Variable.woff2") format("woff2");
+  src: local("Syne"), url("/fonts/Syne-Variable.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 800;
   font-display: block;
 }
 @font-face {
   font-family: "Plus Jakarta Sans";
-  src: url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");
+  src: local("Plus Jakarta Sans"), url("/fonts/PlusJakartaSans-Variable.woff2") format("woff2");
   font-style: normal;
   font-weight: 200 800;
   font-display: block;
 }
 @font-face {
   font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-Regular.woff2") format("woff2");
+  src: local("Space Mono"), url("/fonts/SpaceMono-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
   font-display: block;
 }
 @font-face {
   font-family: "Space Mono";
-  src: url("/fonts/SpaceMono-Bold.woff2") format("woff2");
+  src: local("Space Mono Bold"), url("/fonts/SpaceMono-Bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
   font-display: block;
