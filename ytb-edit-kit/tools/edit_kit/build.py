@@ -3,7 +3,7 @@
 # usage: python tools/edit_kit/build.py <video folder>
 #   then: cd <video>/project && npx hyperframes check && npx hyperframes render . -o ../renders/<name>_v01.mp4
 # Kinds and options: tools/edit_kit/KINDS.md
-import html as H, json, pathlib, re, subprocess, sys, importlib, math
+import html as H, json, pathlib, re, subprocess, sys, importlib, math, shutil
 KIT = pathlib.Path(__file__).parent; sys.path.insert(0, str(KIT))
 V = pathlib.Path(sys.argv[1]).resolve(); P = V / "project"
 ROOT = KIT.parent.parent
@@ -625,6 +625,19 @@ END = SEC_T[-1]
 if ONLY:
     a_, b_ = SEC_T[[n for _, n in SECTIONS].index(ONLY)], SEC_T[[n for _, n in SECTIONS].index(ONLY) + 1]
     hosts = [(n, 0.0, d) for n, a, d in hosts]; sfx = [(x - a_, f, v, d) for x, f, v, d in sfx if a_ <= x < b_]; END = b_ - a_
+# Vendor the already-installed GSAP runtime into the generated composition.
+# This removes the CDN dependency at render time and keeps the HTML self-contained.
+GSAP_SOURCE = KIT.parents[2] / "node_modules" / "gsap" / "dist" / "gsap.min.js"
+GSAP_TARGET = P / "assets" / "vendor" / "gsap.min.js"
+GSAP_TARGET.parent.mkdir(parents=True, exist_ok=True)
+if GSAP_SOURCE.is_file():
+    shutil.copy2(GSAP_SOURCE, GSAP_TARGET)
+elif not GSAP_TARGET.is_file():
+    raise SystemExit(
+        "Local GSAP runtime not found. Install the repository's locked npm dependencies "
+        "or place gsap.min.js at " + str(GSAP_TARGET) + ". No CDN fallback is used."
+    )
+
 bgm_src = next((p for p in [V / "audio" / "music.wav", V / "audio" / "music.mp3"] if p.exists()), None)
 bgm_tag = ""
 if bgm_src:
@@ -635,7 +648,7 @@ root = f'''<!doctype html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/vendor/gsap.min.js"></script>
     {TH.font_css(P)}
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
