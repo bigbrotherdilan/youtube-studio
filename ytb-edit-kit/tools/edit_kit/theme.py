@@ -2,7 +2,7 @@
 # The kit is written in one reference palette (a warm light page, dark ink, a gold accent, white cards);
 # every colour of that palette is moved to the creator's own: page -> background, ink -> text, gold -> accent.
 # Real-app chrome (dark code windows, chat apps) and signal colours (red = wrong, green = ok) stay as they are.
-import json, pathlib, re
+import json, pathlib, re, os
 
 REF_BG, REF_INK, REF_AC = (0xF5, 0xF4, 0xEE), (0x1F, 0x1E, 0x1D), (0xF2, 0xC2, 0x00)
 # neutrals of the reference page (between page and ink) -> placed on the creator's page->text line
@@ -62,45 +62,114 @@ class Theme:
         return text.replace('"Montserrat"', f'"{title}"').replace('"JetBrains Mono"', f'"{mono}"')
 
     def font_link(self):
-        fams = dict.fromkeys([self.family(self.font_title), self.family(self.font_body), self.family(self.font_mono)])
-        return "\n      ".join(f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={f.replace(" ", "+")}&display=block" />' for f in fams)
+        """No remote stylesheet links: renders must not depend on network font loading."""
+        return ""
 
     def font_css(self, project_dir):
-        """Download Google Fonts .woff2 locally so HyperFrames renders deterministically and single-weight fonts never 400."""
+        """Use local font assets first. Network downloads are opt-in and cached per video project.
+
+        Put licensed WOFF2/WOFF/TTF/OTF files in ytb-edit-kit/brand/fonts or
+        <video-project>/assets/fonts. Set CINEMATIC_ALLOW_FONT_DOWNLOAD=1 only
+        when intentionally populating a cache while online. Normal builds are offline.
+        """
+        import shutil
         import urllib.request
-        fams = list(dict.fromkeys([self.family(self.font_title), self.family(self.font_body), self.family(self.font_mono)]))
-        fdir = pathlib.Path(project_dir) / "assets" / "fonts"
+
+        project_dir = pathlib.Path(project_dir)
+        fdir = project_dir / "assets" / "fonts"
         fdir.mkdir(parents=True, exist_ok=True)
-        ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-        css_blocks, fallback_links = [], []
-        for fam in fams:
-            slug = fam.replace(" ", "+")
-            css_text = None
-            for suffix in (":wght@400;500;600;700;800;900", ":wght@400;700", ""):
-                url = f"https://fonts.googleapis.com/css2?family={slug}{suffix}&display=block"
+        kit_root = pathlib.Path(__file__).resolve().parents[2]
+        shared_dirs = [
+            kit_root / "brand" / "fonts",
+            kit_root / "assets" / "fonts",
+        ]
+        families = list(dict.fromkeys([
+            self.family(self.font_title),
+            self.family(self.font_body),
+            self.family(self.font_mono),
+        ]))
+
+        def slug(value):
+            return re.sub(r"[^a-z0-9]+", "", value.lower())
+
+        # Copy approved shared fonts into the project's own cache so generated
+        # HTML remains self-contained when moved or rendered offline.
+        for source_dir in shared_dirs:
+            if not source_dir.is_dir():
+                continue
+            for source in source_dir.iterdir():
+                if source.suffix.lower() not in {".woff2", ".woff", ".ttf", ".otf"}:
+                    continue
+                target = fdir / source.name
+                if not target.exists():
+                    shutil.copy2(source, target)
+
+        # Existing project-local cache is always preferred. Network is strictly opt-in.
+        if os.environ.get("CINEMATIC_ALLOW_FONT_DOWNLOAD") == "1":
+            ua = "Mozilla/5.0 (compatible; CinematicEngineFontCache/1.0)"
+            for family in families:
+                css_text = None
+                url = (
+                    "https://fonts.googleapis.com/css2?family="
+                    + family.replace(" ", "+")
+                    + ":wght@400;500;600;700;800;900&display=swap"
+                )
                 try:
                     req = urllib.request.Request(url, headers={"User-Agent": ua})
-                    with urllib.request.urlopen(req, timeout=6) as r:
-                        css_text = r.read().decode("utf8")
-                        break
+                    with urllib.request.urlopen(req, timeout=8) as response:
+                        css_text = response.read().decode("utf-8")
                 except Exception:
                     continue
-            if not css_text:
-                fallback_links.append(f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={slug}&display=block" />')
+                if not css_text:
+                    continue
+
+                def save_font(match):
+                    remote = match.group(1)
+                    suffix = pathlib.PurePosixPath(remote.split("?", 1)[0]).suffix or ".woff2"
+                    name = re.sub(r"[^a-zA-Z0-9_-]", "_", family) + suffix
+                    destination = fdir / name
+                    if not destination.exists():
+                        try:
+                            request = urllib.request.Request(remote, headers={"User-Agent": ua})
+                            with urllib.request.urlopen(request, timeout=10) as response:
+                                destination.write_bytes(response.read())
+                        except Exception:
+                            return match.group(0)
+                    return 'url("assets/fonts/' + name + '")'
+
+                local_css = re.sub(r"url\((https://[^)]+)\)", save_font, css_text)
+                # Only persist CSS when every remote font URL was rewritten.
+                if "https://" not in local_css:
+                    cache_css = fdir / (re.sub(r"[^a-zA-Z0-9_-]", "_", family) + ".css")
+                    cache_css.write_text(local_css, encoding="utf-8")
+
+        css_blocks = []
+        for family in families:
+            cache_css = fdir / (re.sub(r"[^a-zA-Z0-9_-]", "_", family) + ".css")
+            if cache_css.exists():
+                css_blocks.append(cache_css.read_text(encoding="utf-8"))
                 continue
-            def _save_font(m):
-                u = m.group(1)
-                name = re.sub(r"[^a-zA-Z0-9._-]", "_", fam) + "_" + u.rsplit("/", 1)[-1]
-                dst = fdir / name
-                if not dst.exists():
-                    try:
-                        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=8) as r:
-                            dst.write_bytes(r.read())
-                    except Exception:
-                        return m.group(0)
-                return f'url("assets/fonts/{name}")'
-            css_blocks.append(re.sub(r"url\((https://[^)]+)\)", _save_font, css_text))
-        out = "\n      ".join(fallback_links)
-        if css_blocks:
-            out += ("\n      " if out else "") + "<style>\n" + "\n".join(css_blocks) + "\n      </style>"
-        return out
+
+            family_slug = slug(family)
+            matches = [
+                path for path in fdir.iterdir()
+                if path.is_file()
+                and path.suffix.lower() in {".woff2", ".woff", ".ttf", ".otf"}
+                and family_slug in slug(path.stem)
+            ]
+            if not matches:
+                # System fallback is deterministic and avoids remote font requests.
+                continue
+            faces = []
+            for path in sorted(matches):
+                weight = 700 if "bold" in path.stem.lower() else 400
+                faces.append(
+                    "@font-face{font-family:'" + family + "';"
+                    "src:url('assets/fonts/" + path.name + "') format('"
+                    + ("woff2" if path.suffix.lower() == ".woff2" else "truetype")
+                    + "');font-style:normal;font-weight:" + str(weight)
+                    + ";font-display:block;}"
+                )
+            css_blocks.extend(faces)
+
+        return "<style>\n" + "\n".join(css_blocks) + "\n</style>" if css_blocks else ""
