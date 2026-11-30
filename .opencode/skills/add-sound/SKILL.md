@@ -9,13 +9,13 @@ Turns a silent (or music-less) video into a finished, licensed, mastered file:
 `VIDEO-sound.mp4` + `VIDEO-sound-soundtrack.wav` + `VIDEO-sound-CREDITS.md`, saved next to the
 source video unless the user names another place.
 
-All scripts run through the wrapper, which sets up its own Python (numpy) on first use:
+All scripts run through the skill-local wrapper, which sets up its own Python (numpy) on first use:
 
 ```bash
 S=~/.claude/skills/add-sound/scripts   # then: $S/run <script> …
 ```
 
-Library: `~/Music/ClaudeSoundLibrary` (`sounds/`, `index.json`, `history.jsonl`, `projects/`).
+Library: `CINEMATIC_SOUND_LIBRARY` or `~/Music/CinematicSoundLibrary` (`sounds/`, `index.json`, `history.jsonl`, `projects/`).
 Work directory: make a fresh one in your scratchpad (or `/tmp`) per video, never inside `sounds/`.
 
 ## Modes
