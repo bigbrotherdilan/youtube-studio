@@ -87,7 +87,7 @@ Use `references/sound-design.md`. Design sound at the same time as picture. Narr
 ### 7. Quality gate
 Use `references/quality-gates.md`. Never call a video complete merely because a render command exited successfully. Inspect representative frames and the full playback; verify audio, timing, aspect ratio, captions, factual accuracy, and export properties.
 
-## Existing skills: compose, do not duplicate
+## Department playbooks\n\nUse the focused playbooks in this skill folder when needed:\n- `directors/README.md`\n- `cinematography/README.md`\n- `motion/README.md` (including `src/CinematicMotion.jsx`)\n- `vfx/README.md`\n- `sound/README.md`\n- `storytelling/README.md`\n- `editing/README.md`\n- `continuity/README.md`\n- `quality-control/README.md`\n- `templates/shot-card.md`\n\n## Existing skills: compose, do not duplicate
 
 The repository already contains a broad skill library under `.opencode/skills/`. When relevant, invoke/read the existing skills rather than recreating their knowledge. Especially check:
 - `video-editing-router`, `editing-videos`, `video-code-editing`
