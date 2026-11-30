@@ -1,0 +1,275 @@
+[
+ {
+  "k": 0,
+  "t": 0.0,
+  "e": 1.74,
+  "kind": "words",
+  "at": "It feels like magic"
+ },
+ {
+  "k": 1,
+  "t": 1.74,
+  "e": 7.63,
+  "kind": "chat",
+  "at": "You open a fresh browser"
+ },
+ {
+  "k": 2,
+  "t": 7.63,
+  "e": 10.91,
+  "kind": "words",
+  "at": "spits out 400 lines"
+ },
+ {
+  "k": 3,
+  "t": 10.91,
+  "e": 15.65,
+  "kind": "gauge",
+  "at": "A rush of pure dopamine"
+ },
+ {
+  "k": 4,
+  "t": 15.65,
+  "e": 19.7,
+  "kind": "words",
+  "at": "until three days later"
+ },
+ {
+  "k": 5,
+  "t": 19.7,
+  "e": 24.98,
+  "kind": "term",
+  "at": "You open the console"
+ },
+ {
+  "k": 6,
+  "t": 24.98,
+  "e": 31.09,
+  "kind": "chat",
+  "at": "you paste it back to the AI"
+ },
+ {
+  "k": 7,
+  "t": 31.09,
+  "e": 40.53,
+  "kind": "chips",
+  "at": "And it breaks three other files"
+ },
+ {
+  "k": 8,
+  "t": 40.53,
+  "e": 45.69,
+  "kind": "meter",
+  "at": "And suddenly, that intoxicating feeling"
+ },
+ {
+  "k": 9,
+  "t": 45.69,
+  "e": 54.78,
+  "kind": "words",
+  "at": "Because sitting in the dark at 2"
+ },
+ {
+  "k": 10,
+  "t": 54.78,
+  "e": 63.31,
+  "kind": "strike2",
+  "at": "You didn't build software"
+ },
+ {
+  "k": 11,
+  "t": 63.31,
+  "e": 69.57,
+  "kind": "strike2",
+  "at": "Every tech CEO on Wall Street"
+ },
+ {
+  "k": 12,
+  "t": 69.57,
+  "e": 79.39,
+  "kind": "bars2",
+  "at": "The number of people who think"
+ },
+ {
+  "k": 13,
+  "t": 79.39,
+  "e": 84.15,
+  "kind": "chips",
+  "at": "It looks like a golden age"
+ },
+ {
+  "k": 14,
+  "t": 84.15,
+  "e": 91.73,
+  "kind": "words",
+  "at": "Until you look at the other curve"
+ },
+ {
+  "k": 15,
+  "t": 91.73,
+  "e": 111.46,
+  "kind": "nodes",
+  "at": "While code generation is reaching"
+ },
+ {
+  "k": 16,
+  "t": 111.46,
+  "e": 118.83,
+  "kind": "words",
+  "at": "The tech industry has a term"
+ },
+ {
+  "k": 17,
+  "t": 118.83,
+  "e": 129.36,
+  "kind": "chips",
+  "at": "It looks good in a 30-second"
+ },
+ {
+  "k": 18,
+  "t": 129.36,
+  "e": 137.53,
+  "kind": "strike2",
+  "at": "Here is the uncomfortable reality"
+ },
+ {
+  "k": 19,
+  "t": 137.53,
+  "e": 148.04,
+  "kind": "words",
+  "at": "Think about it like this"
+ },
+ {
+  "k": 20,
+  "t": 148.04,
+  "e": 162.31,
+  "kind": "strike2",
+  "at": "The beginner looks at the mountain"
+ },
+ {
+  "k": 21,
+  "t": 162.31,
+  "e": 176.94,
+  "kind": "pick2",
+  "at": "A software engineer is not a bricklayer"
+ },
+ {
+  "k": 22,
+  "t": 176.94,
+  "e": 186.39,
+  "kind": "flow",
+  "at": "When you understand system design"
+ },
+ {
+  "k": 23,
+  "t": 186.39,
+  "e": 197.93,
+  "kind": "hub",
+  "at": "Every piece of software on Earth"
+ },
+ {
+  "k": 24,
+  "t": 197.93,
+  "e": 206.21,
+  "kind": "chapter",
+  "at": "Where does the truth live"
+ },
+ {
+  "k": 25,
+  "t": 206.21,
+  "e": 218.45,
+  "kind": "chapter",
+  "at": "How does information travel"
+ },
+ {
+  "k": 26,
+  "t": 218.45,
+  "e": 228.37,
+  "kind": "chapter",
+  "at": "Amateurs design for when everything goes right"
+ },
+ {
+  "k": 27,
+  "t": 228.37,
+  "e": 236.86,
+  "kind": "file",
+  "at": "When you look at software through these three lenses"
+ },
+ {
+  "k": 28,
+  "t": 236.86,
+  "e": 245.0,
+  "kind": "words",
+  "at": "This brings me to the second biggest lie"
+ },
+ {
+  "k": 29,
+  "t": 245.0,
+  "e": 256.13,
+  "kind": "strike2",
+  "at": "That is pure marketing garbage"
+ },
+ {
+  "k": 30,
+  "t": 256.13,
+  "e": 265.01,
+  "kind": "flow",
+  "at": "When top engineering teams build"
+ },
+ {
+  "k": 31,
+  "t": 265.01,
+  "e": 273.23,
+  "kind": "words",
+  "at": "You do not need an expensive GPU"
+ },
+ {
+  "k": 32,
+  "t": 273.23,
+  "e": 280.75,
+  "kind": "chips",
+  "at": "If you have a potato laptop"
+ },
+ {
+  "k": 33,
+  "t": 280.75,
+  "e": 286.64,
+  "kind": "words",
+  "at": "So right now, if you are sitting"
+ },
+ {
+  "k": 34,
+  "t": 286.64,
+  "e": 301.82,
+  "kind": "pick2",
+  "at": "You can stay a prompt hobbyist"
+ },
+ {
+  "k": 35,
+  "t": 301.82,
+  "e": 319.84,
+  "kind": "nodes",
+  "at": "Or path number two"
+ },
+ {
+  "k": 36,
+  "t": 319.84,
+  "e": 327.27,
+  "kind": "words",
+  "at": "If you choose path number two"
+ },
+ {
+  "k": 37,
+  "t": 327.27,
+  "e": 338.68,
+  "kind": "flow",
+  "at": "In the very next video"
+ },
+ {
+  "k": 38,
+  "t": 338.68,
+  "e": 341.58,
+  "kind": "words",
+  "at": "Click right here and let's start building"
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "background": "#0B0D11",
+  "text": "#F8F9FA",
+  "accent": "#FFB800",
+  "accent_2": "#FF3B30",
+  "font_title": "Syne",
+  "font_body": "Plus Jakarta Sans",
+  "font_mono": "Space Mono",
+  "caption_size": 52,
+  "caption_position": "bottom",
+  "sfx": ["sub_hit", "click", "whoosh", "tape_stop", "riser"],
+  "music": true,
+  "max_hold": 4.5
+}

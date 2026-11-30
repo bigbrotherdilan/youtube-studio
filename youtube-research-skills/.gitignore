@@ -1,0 +1,11 @@
+# secrets
+.env
+tools/.env
+
+# caches
+__pycache__/
+
+# personal Canva ideas doc link
+brand/ideas_doc.md
+
+# media (handled globally by root .gitignore)

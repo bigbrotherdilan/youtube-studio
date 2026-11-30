@@ -1,0 +1,93 @@
+[
+ {
+  "k": 0,
+  "t": 0.0,
+  "e": 3.08,
+  "kind": "words",
+  "at": "It feels like magic"
+ },
+ {
+  "k": 1,
+  "t": 3.08,
+  "e": 8.71,
+  "kind": "chat",
+  "at": "You open a fresh browser"
+ },
+ {
+  "k": 2,
+  "t": 8.71,
+  "e": 15.08,
+  "kind": "screen",
+  "at": "and in eight seconds flat"
+ },
+ {
+  "k": 3,
+  "t": 15.08,
+  "e": 23.19,
+  "kind": "gauge",
+  "at": "Your heart rate spikes"
+ },
+ {
+  "k": 4,
+  "t": 23.19,
+  "e": 27.82,
+  "kind": "words",
+  "at": "I just built software"
+ },
+ {
+  "k": 5,
+  "t": 27.82,
+  "e": 34.36,
+  "kind": "words",
+  "at": "Until three days later"
+ },
+ {
+  "k": 6,
+  "t": 34.36,
+  "e": 40.58,
+  "kind": "screen",
+  "at": "You open the console"
+ },
+ {
+  "k": 7,
+  "t": 40.58,
+  "e": 46.9,
+  "kind": "chat",
+  "at": "you paste it back to the AI"
+ },
+ {
+  "k": 8,
+  "t": 46.9,
+  "e": 50.96,
+  "kind": "chips",
+  "at": "and it breaks three other files"
+ },
+ {
+  "k": 9,
+  "t": 50.96,
+  "e": 56.68,
+  "kind": "meter",
+  "at": "And suddenly that intoxicating feeling"
+ },
+ {
+  "k": 10,
+  "t": 56.68,
+  "e": 62.08,
+  "kind": "words",
+  "at": "Sitting in the dark"
+ },
+ {
+  "k": 11,
+  "t": 62.08,
+  "e": 64.27,
+  "kind": "strike2",
+  "at": "You didn't build software"
+ },
+ {
+  "k": 12,
+  "t": 64.27,
+  "e": 70.41,
+  "kind": "screen",
+  "at": "You were handed a 12,000 piece"
+ }
+]

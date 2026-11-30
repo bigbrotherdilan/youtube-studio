@@ -1,0 +1,492 @@
+{
+  "version": 1,
+  "historyId": "0036ee3d-f4ee-4503-a179-c3651549ccfa",
+  "currentRevision": "faae5478-e5a2-4c19-990e-98da9fe29e65",
+  "pendingChanges": false,
+  "files": {
+    "assets/sfx/boom.wav": {
+      "hash": "133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\13\\133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000"
+    },
+    "assets/sfx/click.wav": {
+      "hash": "a40315ea9ea2eb13d050a2cefd9f37a0a914d25aaa984e2d4dfe39aaa934d111",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a4\\a40315ea9ea2eb13d050a2cefd9f37a0a914d25aaa984e2d4dfe39aaa934d111"
+    },
+    "assets/sfx/ding.wav": {
+      "hash": "6de3f19c1f92810c7940c0c4660d939ca778667e756687a466d8c68bb9a9f87c",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\6d\\6de3f19c1f92810c7940c0c4660d939ca778667e756687a466d8c68bb9a9f87c"
+    },
+    "assets/sfx/error.wav": {
+      "hash": "e25d33fb64374bfb71e2f204c6c60cc86e978af30ab7a2e6a1805c546fb5989e",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\e2\\e25d33fb64374bfb71e2f204c6c60cc86e978af30ab7a2e6a1805c546fb5989e"
+    },
+    "assets/sfx/hit.wav": {
+      "hash": "133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\13\\133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000"
+    },
+    "assets/sfx/pop.wav": {
+      "hash": "3b5b0a524b03358bac02cbaa1fca89f376649ba71792e6ffdc88174521f73a7f",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\3b\\3b5b0a524b03358bac02cbaa1fca89f376649ba71792e6ffdc88174521f73a7f"
+    },
+    "assets/sfx/scratch.wav": {
+      "hash": "293eecf443db6fba0b08d0c0d28fe9ff130ac6d4e9238b549183b494bee0fd52",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\29\\293eecf443db6fba0b08d0c0d28fe9ff130ac6d4e9238b549183b494bee0fd52"
+    },
+    "assets/sfx/typing.wav": {
+      "hash": "75ea1f21de2c03c489c867d3161f5ce2d237bd9081aaea7bd7396de62027ba25",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\75\\75ea1f21de2c03c489c867d3161f5ce2d237bd9081aaea7bd7396de62027ba25"
+    },
+    "assets/sfx/whoosh.wav": {
+      "hash": "e5a8b1af0436679b08b8d34ee0bccb41d7f37e3c08e76e414af8b48686f9e1bd",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\e5\\e5a8b1af0436679b08b8d34ee0bccb41d7f37e3c08e76e414af8b48686f9e1bd"
+    },
+    "compositions/part1.html": {
+      "hash": "54fc52faded7cf9db4753849d88d6b1112b6f27bdec23ebfee78c85f93940414",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\54\\54fc52faded7cf9db4753849d88d6b1112b6f27bdec23ebfee78c85f93940414"
+    },
+    "compositions/part2.html": {
+      "hash": "43df3b1a476d519305535d9af93d5e603355701f4b97cfb8647c2674ec7892cc",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\43\\43df3b1a476d519305535d9af93d5e603355701f4b97cfb8647c2674ec7892cc"
+    },
+    "compositions/part3.html": {
+      "hash": "a9d2345b4297e31572aa169a0eec37e1c19d5395c836347cb73e33b7fbc2d48e",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a9\\a9d2345b4297e31572aa169a0eec37e1c19d5395c836347cb73e33b7fbc2d48e"
+    },
+    "compositions/part4.html": {
+      "hash": "a94c56269c5bd258017bc38af81098e40963fcb278d3f4ce5a22e4ab3c3de21e",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a9\\a94c56269c5bd258017bc38af81098e40963fcb278d3f4ce5a22e4ab3c3de21e"
+    },
+    "compositions/part5.html": {
+      "hash": "a16d4dd61354dacf98dc1186da8d8170c418bec33342a2064ed11c08eb5152b9",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a1\\a16d4dd61354dacf98dc1186da8d8170c418bec33342a2064ed11c08eb5152b9"
+    },
+    "compositions/part6.html": {
+      "hash": "30528a8f5952a8cd058317963027d6ee621aa6c68aa17b906d9dbeb8795b3005",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\30\\30528a8f5952a8cd058317963027d6ee621aa6c68aa17b906d9dbeb8795b3005"
+    },
+    "hyperframes.json": {
+      "hash": "687e5c4a0a6ff969a5f316158089fb408f0c2d8f989d19e47289f7aa34a18d24",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\68\\687e5c4a0a6ff969a5f316158089fb408f0c2d8f989d19e47289f7aa34a18d24"
+    },
+    "index.html": {
+      "hash": "a286ea30943ce6adf5b2c2fdf0c2341bb03baee16f2488d283c830322bc242cd",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a2\\a286ea30943ce6adf5b2c2fdf0c2341bb03baee16f2488d283c830322bc242cd"
+    },
+    "package.json": {
+      "hash": "fb2ec399ed7e788f4ce8915dc2448eede5641ed58c283e9b962c9136adb97d06",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\fb\\fb2ec399ed7e788f4ce8915dc2448eede5641ed58c283e9b962c9136adb97d06"
+    },
+    "assets/voice_tight.wav": {
+      "hash": "dbca1fe35efe67061d2b83ec8496cf0a3cdc7c3abf5a4a8e4acac0dd5ce9e616",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\db\\dbca1fe35efe67061d2b83ec8496cf0a3cdc7c3abf5a4a8e4acac0dd5ce9e616"
+    }
+  },
+  "revisions": {
+    "faae5478-e5a2-4c19-990e-98da9fe29e65": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795785887151,
+      "endedAt": 1795785887185,
+      "files": {
+        "compositions/part1.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\0c\\0c24e6331e51c4a19d3d6ef5581ee511b0da0912ced75020f770c01eb71176f9",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\54\\54fc52faded7cf9db4753849d88d6b1112b6f27bdec23ebfee78c85f93940414"
+        },
+        "compositions/part2.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\48\\483593fc7daa5076f4597894db74ea3d96674cea7007d03d53ad4f6c7c6eed46",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\43\\43df3b1a476d519305535d9af93d5e603355701f4b97cfb8647c2674ec7892cc"
+        },
+        "compositions/part3.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\e2\\e2a40109dcf572424b50dd411f3a7ef665053675cbd940326d9503d2db00f082",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a9\\a9d2345b4297e31572aa169a0eec37e1c19d5395c836347cb73e33b7fbc2d48e"
+        },
+        "compositions/part4.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\88\\88785af5d79aa8f3b781d22b2177afcb18fc66846b592647ee3fd698c38d3b68",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a9\\a94c56269c5bd258017bc38af81098e40963fcb278d3f4ce5a22e4ab3c3de21e"
+        },
+        "compositions/part5.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\19\\19ebea23b3f8378f314ab02824f8d0d9a26546d60c977fe465e8243655315514",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a1\\a16d4dd61354dacf98dc1186da8d8170c418bec33342a2064ed11c08eb5152b9"
+        },
+        "compositions/part6.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\02\\026162280fa01d92f6539a0a9502acaf9e5e5596e3f4a0c4fd5a3b60fa584edf",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\30\\30528a8f5952a8cd058317963027d6ee621aa6c68aa17b906d9dbeb8795b3005"
+        },
+        "index.html": {
+          "before": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\c9\\c992f05d6adb3bf398de055c3a4a68b7c1e71fc5c49a302ebe4d8ecd4fadb808",
+          "after": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\0036ee3d-f4ee-4503-a179-c3651549ccfa\\blobs\\a2\\a286ea30943ce6adf5b2c2fdf0c2341bb03baee16f2488d283c830322bc242cd"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-16"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-0",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-00-at-0.87s.png",
+        "time": 0.87,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698969,
+        "contentHash": "dc681000e40c39f5e21da09c09b2f8ed90a5a862e3710da032fd0a3c7632ff63",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-1",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-01-at-2.74s.png",
+        "time": 2.74,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698970,
+        "contentHash": "17fac144b7cbaf1bb78f809648dcc3a34af84e503f7188194d01b94716cf3e96",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-2",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-02-at-8.63s.png",
+        "time": 8.63,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698970,
+        "contentHash": "0830a96a863e82b3b772f28664fff77317db41922e15a5cde5323660dd8264fe",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-3",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-03-at-16.65s.png",
+        "time": 16.65,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698970,
+        "contentHash": "3a2f8c5614fc2d6203a0a59d9792d806bc48aaec65123051e7ad3ca1543b5e65",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-4",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-04-at-20.7s.png",
+        "time": 20.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698970,
+        "contentHash": "10f6ff58d7370ac0726e8f1424b0a8efe617c13d4d1aa6319742988be4582205",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-5",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-05-at-64.31s.png",
+        "time": 64.31,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698970,
+        "contentHash": "f7c8d81fbed52cc9ccb5d210807cf96080d3d781ff32bd1aba141881ca12e890",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-6",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-06-at-70.57s.png",
+        "time": 70.57,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698971,
+        "contentHash": "a3cfe7fabad62d81f3d48fef799882ba08e30d5c70c98fc54b989812501905ca",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-7",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-07-at-114.34s.png",
+        "time": 114.34,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698971,
+        "contentHash": "a18d36075245697da3ab72b1aded0b2fbe141c4c4cfb0f1e1ff96584016be114",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-8",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-08-at-138.53s.png",
+        "time": 138.53,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698971,
+        "contentHash": "35ade5bc64974ec5e9e3056f4175a256393e9b4097ba081d9441eafd8fb7c7a3",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-9",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-09-at-198.93s.png",
+        "time": 198.93,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698971,
+        "contentHash": "2de8a1c82c064d78962780ea1289a609b7717f67e63d5ec33ec852511439cae0",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-10",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-10-at-207.21s.png",
+        "time": 207.21,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698972,
+        "contentHash": "57dddd29e982b463c324cde95aac0b16b08928972e81bce32e60f06abb071929",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-11",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-11-at-219.45s.png",
+        "time": 219.45,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698972,
+        "contentHash": "a4d8f9f83016ac6762cf13a37c5e26d6b8e0a5194ccb92848d6c6337614106d3",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-12",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-12-at-229.37s.png",
+        "time": 229.37,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698973,
+        "contentHash": "273a998627e8467b4eab2d0637e29388484624e514a6945f2dbcf19298a16af1",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-13",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-13-at-246s.png",
+        "time": 246,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698973,
+        "contentHash": "7e4553e56cb6582047872d8fa1ae0da782f9d6862e3fd7fa59884dfa1398d1e9",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-14",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-14-at-266.01s.png",
+        "time": 266.01,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698974,
+        "contentHash": "b14ee9ee226b1fa1e2d423a8932164da869fa704f4b2611229c6472f11672cd5",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-15",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-15-at-287.64s.png",
+        "time": 287.64,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698974,
+        "contentHash": "13f90336028bb22b051e1268c5e8911ad696d9fc9b37a1cf7d1d7a0c70f39e0a",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "56cf0598-e0bd-498b-acef-fe1cb2846b0e-16",
+        "image": "C:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\storyboard\\frames\\frame-16-at-339.68s.png",
+        "time": 339.68,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795783698975,
+        "contentHash": "68b31b0e74697a2b91213306a6cd585ce848ed1047b2534aca4a05a24b3a9d72",
+        "revision": null,
+        "inputFingerprint": "0c21f8556905e852d111dde4e1fc88d6fcedf5b0896ae22b9b3c0aee95c13dee",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "4339200b-844c-4c2d-86ea-f90f6f4bf228",
+      "completedAt": 1795786564848,
+      "output": "c:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_illusion_of_ai_developer\\renders\\01_illusion_of_ai_developer.mp4",
+      "status": "completed",
+      "revision": "faae5478-e5a2-4c19-990e-98da9fe29e65"
+    },
+    "retainedRevisions": [
+      "faae5478-e5a2-4c19-990e-98da9fe29e65"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

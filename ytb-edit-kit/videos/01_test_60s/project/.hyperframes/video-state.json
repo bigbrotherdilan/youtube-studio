@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "historyId": "8759a9e4-7429-44b4-bf46-4930ff3eb8f8",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/screens/code_cascade.png": {
+      "hash": "b30eb1cd47d701a67bf854e278d3d959e370acdefe10b4219f310b5c8c0778c6",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\b3\\b30eb1cd47d701a67bf854e278d3d959e370acdefe10b4219f310b5c8c0778c6"
+    },
+    "assets/screens/error_crash_2am.png": {
+      "hash": "a4e4c5bca07fe69b01414660b0d14a6607273ece814147b625b328d7bf36ac54",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\a4\\a4e4c5bca07fe69b01414660b0d14a6607273ece814147b625b328d7bf36ac54"
+    },
+    "assets/screens/puzzle_shatter.png": {
+      "hash": "3818568000c58d5788502100b55b81e2a76aaba4f6e94d08eea57b9b41e26993",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\38\\3818568000c58d5788502100b55b81e2a76aaba4f6e94d08eea57b9b41e26993"
+    },
+    "assets/sfx/boom.wav": {
+      "hash": "133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\13\\133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000"
+    },
+    "assets/sfx/click.wav": {
+      "hash": "a40315ea9ea2eb13d050a2cefd9f37a0a914d25aaa984e2d4dfe39aaa934d111",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\a4\\a40315ea9ea2eb13d050a2cefd9f37a0a914d25aaa984e2d4dfe39aaa934d111"
+    },
+    "assets/sfx/ding.wav": {
+      "hash": "6de3f19c1f92810c7940c0c4660d939ca778667e756687a466d8c68bb9a9f87c",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\6d\\6de3f19c1f92810c7940c0c4660d939ca778667e756687a466d8c68bb9a9f87c"
+    },
+    "assets/sfx/error.wav": {
+      "hash": "e25d33fb64374bfb71e2f204c6c60cc86e978af30ab7a2e6a1805c546fb5989e",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\e2\\e25d33fb64374bfb71e2f204c6c60cc86e978af30ab7a2e6a1805c546fb5989e"
+    },
+    "assets/sfx/hit.wav": {
+      "hash": "133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\13\\133dc1d03af10d1ede1853c1034474c5074b21301a4f72c9b34a36ca3a877000"
+    },
+    "assets/sfx/pop.wav": {
+      "hash": "3b5b0a524b03358bac02cbaa1fca89f376649ba71792e6ffdc88174521f73a7f",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\3b\\3b5b0a524b03358bac02cbaa1fca89f376649ba71792e6ffdc88174521f73a7f"
+    },
+    "assets/sfx/scratch.wav": {
+      "hash": "293eecf443db6fba0b08d0c0d28fe9ff130ac6d4e9238b549183b494bee0fd52",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\29\\293eecf443db6fba0b08d0c0d28fe9ff130ac6d4e9238b549183b494bee0fd52"
+    },
+    "assets/sfx/typing.wav": {
+      "hash": "75ea1f21de2c03c489c867d3161f5ce2d237bd9081aaea7bd7396de62027ba25",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\75\\75ea1f21de2c03c489c867d3161f5ce2d237bd9081aaea7bd7396de62027ba25"
+    },
+    "assets/sfx/whoosh.wav": {
+      "hash": "e5a8b1af0436679b08b8d34ee0bccb41d7f37e3c08e76e414af8b48686f9e1bd",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\e5\\e5a8b1af0436679b08b8d34ee0bccb41d7f37e3c08e76e414af8b48686f9e1bd"
+    },
+    "compositions/part1.html": {
+      "hash": "12632b88f26488b3f04ff0f5cc2d5772a4615457dd822ba160b16dde5612e18f",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\12\\12632b88f26488b3f04ff0f5cc2d5772a4615457dd822ba160b16dde5612e18f"
+    },
+    "compositions/part2.html": {
+      "hash": "ae0620cf7a0c338ce4e34a5c0e856f1c8286d41107ee076a0fa5db4240f78807",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\ae\\ae0620cf7a0c338ce4e34a5c0e856f1c8286d41107ee076a0fa5db4240f78807"
+    },
+    "hyperframes.json": {
+      "hash": "687e5c4a0a6ff969a5f316158089fb408f0c2d8f989d19e47289f7aa34a18d24",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\68\\687e5c4a0a6ff969a5f316158089fb408f0c2d8f989d19e47289f7aa34a18d24"
+    },
+    "index.html": {
+      "hash": "894cd17707a1a4543fcb25b2ebeff1f3c6dbc214f2a197a205b4574791560f9f",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\89\\894cd17707a1a4543fcb25b2ebeff1f3c6dbc214f2a197a205b4574791560f9f"
+    },
+    "package.json": {
+      "hash": "fb2ec399ed7e788f4ce8915dc2448eede5641ed58c283e9b962c9136adb97d06",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\fb\\fb2ec399ed7e788f4ce8915dc2448eede5641ed58c283e9b962c9136adb97d06"
+    },
+    "assets/music.wav": {
+      "hash": "6e804f4d387bec516ec31a6e13b4e2f9d4fde963be89c84b0ca60dd275bab770",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\6e\\6e804f4d387bec516ec31a6e13b4e2f9d4fde963be89c84b0ca60dd275bab770"
+    },
+    "assets/voice_tight.wav": {
+      "hash": "759d758396b1c701e00a251328bbb01c07b30c55a0e56da1e3224538c5614499",
+      "content": "C:\\Users\\BIG BROTHER\\.cache\\hyperframes\\history\\8759a9e4-7429-44b4-bf46-4930ff3eb8f8\\blobs\\75\\759d758396b1c701e00a251328bbb01c07b30c55a0e56da1e3224538c5614499"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "37bc8b3f-bb23-49e2-aaf5-4353721017fc",
+      "completedAt": 1795790633660,
+      "output": "c:\\Users\\BIG BROTHER\\Desktop\\Edit\\ytb-edit-kit\\videos\\01_test_60s\\renders\\01_test_60s.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
