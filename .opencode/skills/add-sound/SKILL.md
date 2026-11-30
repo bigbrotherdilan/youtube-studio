@@ -9,14 +9,39 @@ Turns a silent (or music-less) video into a finished, licensed, mastered file:
 `VIDEO-sound.mp4` + `VIDEO-sound-soundtrack.wav` + `VIDEO-sound-CREDITS.md`, saved next to the
 source video unless the user names another place.
 
-All scripts run through the skill-local wrapper, which sets up its own Python (numpy) on first use:
+## Tool installation and portable paths
 
-```bash
-S=~/.claude/skills/add-sound/scripts   # then: $S/run <script> …
+This skill may be installed under different agent directories. Never assume a Claude-specific
+home path such as `~/.claude/skills`.
+
+Resolve the skill's own directory from the active agent's skill metadata or the directory
+containing this `SKILL.md`. The expected optional layout is:
+
+```text
+add-sound/
+  SKILL.md
+  scripts/
+    run
+  references/
+    craft.md
+    cue-sheet.md
 ```
 
-Library: `CINEMATIC_SOUND_LIBRARY` or `~/Music/CinematicSoundLibrary` (`sounds/`, `index.json`, `history.jsonl`, `projects/`).
-Work directory: make a fresh one in your scratchpad (or `/tmp`) per video, never inside `sounds/`.
+Before using commands, verify that `scripts/run` exists and is executable. Set `S` to the
+resolved absolute path to this skill's `scripts` directory; do not hard-code the installation
+directory. If the scripts are not present, stop and explain that this skill's runtime assets
+are not installed rather than guessing another agent's home directory.
+
+Example (POSIX shell, after resolving the directory):
+```bash
+S="/absolute/path/to/active/skill/scripts"
+"$S/run" --help
+```
+
+Use a configurable library location. Prefer `CINEMATIC_SOUND_LIBRARY` when set; otherwise use
+`~/Music/CinematicSoundLibrary`. Keep the library separate from the installed skill directory
+so skill upgrades do not overwrite user audio history. Work directory: make a fresh one in the
+project's scratch/output area (or system temp directory) per video, never inside the sound library.
 
 ## Modes
 
