@@ -249,6 +249,7 @@ export const VelocityShort = () => {
           }}>
             <Caption size={68}>Change the paint.</Caption>
             <Caption size={68} accent delay={8}>Watch it render live.</Caption>
+          <RevealWipe duration={14} />
           </AbsoluteFill>
         </Clip>
       </Sequence>
@@ -266,6 +267,7 @@ export const VelocityShort = () => {
           }}>
             <Caption size={66}>Hover a part.</Caption>
             <Caption size={66} accent delay={8}>See the engineering.</Caption>
+          <RevealWipe duration={14} />
           </AbsoluteFill>
         </Clip>
       </Sequence>
@@ -279,6 +281,7 @@ export const VelocityShort = () => {
           }}>
             <Caption size={66}>Cinematic. Interactive.</Caption>
             <Caption size={66} accent delay={8}>Running in your browser.</Caption>
+          <RevealWipe duration={14} />
           </AbsoluteFill>
         </Clip>
       </Sequence>
@@ -286,6 +289,7 @@ export const VelocityShort = () => {
       <Sequence from={864} durationInFrames={246}>
         <Clip src="cta.mp4" duration={246} camera="push">
           <CTA />
+          <RevealWipe duration={16} />
         </Clip>
       </Sequence>
 
