@@ -166,7 +166,7 @@ class Theme:
                 faces.append(
                     "@font-face{font-family:'" + family + "';"
                     "src:url('assets/fonts/" + path.name + "') format('"
-                    + ("woff2" if path.suffix.lower() == ".woff2" else "truetype")
+                    + {".woff2": "woff2", ".woff": "woff", ".otf": "opentype", ".ttf": "truetype"}[path.suffix.lower()]
                     + "');font-style:normal;font-weight:" + str(weight)
                     + ";font-display:block;}"
                 )
