@@ -1,6 +1,6 @@
 # Cinematic Engine architecture
 
-**Status:** Foundation / first integration pass  
+**Status:** Foundation plus first implementation pass  
 **Scope:** Project-level creative and technical orchestration for Remotion + HyperFrames  
 **Compatibility:** Antigravity IDE and OpenCode via the shared Agent Skills location
 
@@ -86,7 +86,7 @@ Reviewed master + report
 
 These are tracked risks, not changes made in this foundation commit.
 
-## 6. Non-goals of this foundation
+## 7. Non-goals of this foundation
 
 - No package upgrades or installs.
 - No edits to Remotion compositions.
@@ -95,7 +95,7 @@ These are tracked risks, not changes made in this foundation commit.
 - No bulk rendering or generated-media commits.
 - No automatic visual restyling of existing videos.
 
-## 7. Next implementation milestones
+## 8. Next implementation milestones
 
 1. Run local skill discovery in both agents and confirm the director skill is visible.
 2. Add a shared design-token adapter only after deciding which visual identity is authoritative for each project type.
